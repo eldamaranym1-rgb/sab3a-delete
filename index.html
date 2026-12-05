@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مسح الحساب والبيانات - السبعة المعكوسة</title>
+<title>مسح الحساب والبيانات - 7 Twist (السبعة المعكوسة سابقًا)</title>
 <style>
   body { font-family: system-ui, sans-serif; line-height: 1.8; max-width: 680px; margin: 0 auto; padding: 24px 16px; color: #1c1c1c; background: #fff; }
   h1 { font-size: 1.5rem; }
@@ -18,7 +18,7 @@
 </head>
 <body>
 <h1>مسح الحساب والبيانات</h1>
-<p>في «السبعة المعكوسة» اللعب الأونلاين بيستخدم حساب ضيف مجهول، من غير إيميل ولا رقم تليفون.</p>
+<p>في «7 Twist (السبعة المعكوسة سابقًا)» اللعب الأونلاين بيستخدم حساب ضيف مجهول، من غير إيميل ولا رقم تليفون.</p>
 
 <h2>الأسرع: من جوه اللعبة</h2>
 <p>افتح اللعبة ← الإعدادات ← <b>مسح الحساب والبيانات</b>، وأكّد الطلب. المسح بيتم فورًا: حساب الضيف، والأوضة اللي أنت صاحبها (أو عضويتك في الأوضة الحالية)، وكل البيانات المحفوظة على الجهاز.</p>
@@ -27,7 +27,7 @@
 <p class="muted">ابعت لنا طلب المسح بالإيميل. اكتب كود الأوضة أو اسمك في اللعبة لو فاكرهم، عشان نلاقي البيانات الأونلاين.</p>
 <p><a class="btn" id="mail" href="mailto:info@integration-ss.com?subject=%D8%B7%D9%84%D8%A8%20%D9%85%D8%B3%D8%AD%20%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D9%83%D9%88%D8%B3%D8%A9">ابعت طلب مسح على الإيميل</a></p>
 <form id="form" action="mailto:info@integration-ss.com" method="get" enctype="text/plain">
-  <input type="hidden" name="subject" value="طلب مسح بيانات السبعة المعكوسة">
+  <input type="hidden" name="subject" value="طلب مسح بيانات 7 Twist (السبعة المعكوسة سابقًا)">
   <label for="code">كود الأوضة (لو تعرفه)</label>
   <input id="code" name="code" maxlength="4" inputmode="numeric" autocomplete="off">
   <label for="name">اسمك في اللعبة (لو فاكره)</label>
@@ -41,7 +41,7 @@
 
 <section class="en">
 <h1>Delete account and data</h1>
-<p>Online play in Sab3a El Ma3koosa uses an anonymous guest account, not linked to an email or phone number.</p>
+<p>Online play in 7 Twist (formerly Sab3a El Ma3koosa) uses an anonymous guest account, not linked to an email or phone number.</p>
 <h2>Fastest: in the app</h2>
 <p>Open the game → Settings → <b>Delete account and data</b>, and confirm. Deletion is immediate: the guest account, any room you host (or your membership in the current room), and all data stored on the device.</p>
 <h2>If you no longer have the app</h2>
@@ -57,13 +57,13 @@
     const name = document.getElementById('name').value.trim();
     const notes = document.getElementById('notes').value.trim();
     const body = [
-      'طلب مسح حساب وبيانات السبعة المعكوسة',
+      'طلب مسح حساب وبيانات 7 Twist (السبعة المعكوسة سابقًا)',
       code ? 'كود الأوضة: ' + code : '',
       name ? 'الاسم في اللعبة: ' + name : '',
       notes ? 'ملاحظات: ' + notes : ''
     ].filter(Boolean).join('\n');
     const url = 'mailto:info@integration-ss.com'
-      + '?subject=' + encodeURIComponent('طلب مسح بيانات السبعة المعكوسة')
+      + '?subject=' + encodeURIComponent('طلب مسح بيانات 7 Twist (السبعة المعكوسة سابقًا)')
       + '&body=' + encodeURIComponent(body);
     location.href = url;
   });
